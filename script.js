@@ -1,10 +1,10 @@
-const qty=document.getElementById('qty');
-const price=document.getElementById('price');
-const total=document.getElementById('total');
-function calculateTotal(){
-    let q=parseFloat(qty.value);
-    let p=parseFloat(price.value);
-    total.value=q*p;
+let qty = document.getElementById("qty");
+let price = document.getElementById("price");
+let total = document.getElementById("total");
+
+function calculate(){
+    total.innerText = (qty.value * price.value || 0).toFixed(2);
 }
-qty.addEventListener('input',calculateTotal);
-price.addEventListener('input',calculateTotal);
+
+qty.addEventListener("input",calculate);
+price.addEventListener("input",calculate);
